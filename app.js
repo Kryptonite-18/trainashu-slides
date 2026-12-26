@@ -26,7 +26,7 @@ function render() {
       <div class="meta"><span class="imp ${i.importance === 'must' ? 'must' : 'good'}">${i.importance === 'must' ? 'Must know' : 'Good to know'}</span><span class="kind">${esc(i.kind || 'Deck')}</span></div>
       <div class="tags">${(i.tags || []).slice(0, 5).map(t => `<span>${esc(t)}</span>`).join('')}</div>
       <div class="bounty"><span>Bounty</span><b>Day ${dayNo(i.date)} of the grind</b></div>
-      <div class="acts">${u ? `<a class="btn" href="${esc(u)}"${u.startsWith('https') ? ' target="_blank" rel="noopener"' : ''}>Open deck</a>` : ''}${p ? `<a class="btn alt" href="${esc(p)}" download>PDF ⬇</a>` : ''}</div>
+      <div class="acts">${u ? `<a class="btn" href="${esc(u)}"${u.startsWith('https') ? ' target="_blank" rel="noopener"' : ''}>Open deck</a>` : ''}${p ? `<a class="btn alt" href="${esc(p)}" download>PDF ⬇</a>` : ''}${safeUrl(i.alt) ? `<a class="btn alt" href="${esc(safeUrl(i.alt))}" target="_blank" rel="noopener">Slides ▶</a>` : ''}</div>
     </article>`;
   }).join('') : `<div class="empty"><h3>No treasure on that island yet</h3>Nothing matches "${esc(q)}". Try another word, or check back: new decks drop as the voyage goes on.</div>`;
 }
