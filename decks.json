@@ -22,5 +22,29 @@
   ],
   "url": "decks/svm/",
   "pdf": "decks/svm/SVM-train.ashu.pdf"
+ },
+ {
+  "id": "svm-kernels",
+  "date": "2026-12-26",
+  "title": "SVM Kernels: Bend the Data, Not the Line",
+  "arc": "Classification arc",
+  "importance": "must",
+  "kind": "Deep dive",
+  "tags": [
+   "svm kernels",
+   "kernel trick",
+   "rbf",
+   "gaussian kernel",
+   "polynomial kernel",
+   "linear kernel",
+   "sigmoid",
+   "gamma",
+   "non-linear data",
+   "higher dimension",
+   "feature mapping",
+   "svm"
+  ],
+  "url": "decks/svm-kernels/",
+  "pdf": "decks/svm-kernels/SVM-Kernels-train.ashu.pdf"
  }
 ]
