@@ -16,10 +16,10 @@ function render() {
   const now = new Date();
   $('sDay').textContent = Math.max(0, Math.floor((new Date(now.getFullYear(), now.getMonth(), now.getDate()) - DAY0) / 864e5));
   $('count').textContent = shown.length ? `${shown.length} deck${shown.length > 1 ? 's' : ''} found${q ? ` for "${q}"` : ''}` : '';
-  const newest = items[0]?.date;
+  const newest = items[0]?.id;
   $('grid').innerHTML = shown.length ? shown.map(i => {
     const u = safeUrl(i.url), p = safeUrl(i.pdf), deep = i.kind === 'Deep dive';
-    return `<article class="card${deep ? ' deep' : ''}">${i.date === newest ? '<span class="new">NEW!</span>' : ''}
+    return `<article class="card${deep ? ' deep' : ''}">${i.id === newest ? '<span class="new">NEW!</span>' : ''}
       <div class="w">WANTED</div>
       <h3>${esc(i.title)}</h3>
       <div class="meta"><span class="arc">${esc(i.arc || 'Side quest')}</span></div>
@@ -35,7 +35,7 @@ $('q').addEventListener('input', e => { q = e.target.value.trim(); render(); });
 $('arcs').addEventListener('click', e => { const b = e.target.closest('.chip'); if (b) { arc = b.dataset.a; render(); } });
 
 fetch('decks.json').then(r => r.json()).then(d => {
-  items = d.sort((a, b) => String(b.date).localeCompare(String(a.date)) || (b.kind === 'Deep dive') - (a.kind === 'Deep dive'));
+  items = d.map((x, k) => ({...x, _k: k})).sort((a, b) => String(b.date).localeCompare(String(a.date)) || b._k - a._k);
   render();
 }).catch(() => { $('count').textContent = 'Could not load the decks. Refresh to try again.'; });
 }
