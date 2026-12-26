@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>train.ashu Slide Log</title>
+<meta name="description" content="Free animated machine learning slide decks from the train.ashu learn-in-public voyage: search a topic, open the deck, download the PDF.">
+<meta name="claude:search" content="A pirate-adventure themed library of machine learning lecture slide decks from a learn-in-public challenge. Visitors search topics like regression, PCA or SVM, filter by arc, and open or download each deck from wanted-poster style cards. Looks like a sunset ocean with a sailing ship and parchment bounty posters.">
+<link href="fonts/fonts.css" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--sea:#0d4a68;--deep:#072a3d;--sand:#f4e4bf;--paper:#efd9a7;--ink:#2a1d10;--red:#e2342c;--gold:#ffc83d;--foam:#e9f6fb}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--deep);color:var(--foam);font:16px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Bangers,Impact,sans-serif;font-weight:400;letter-spacing:.02em;line-height:1.05;margin:0}
+a{color:inherit}
+button,input,select{font:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:linear-gradient(#ff9a3c 0%,#ff6b4a 30%,#c2416b 55%,var(--sea) 56%,var(--deep) 100%);position:relative;overflow:hidden}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:16px 0;gap:12px;flex-wrap:wrap}
+.brand{font-family:Bangers,Impact,sans-serif;font-size:28px;color:#fff;text-decoration:none;text-shadow:2px 2px 0 var(--ink)}
+.ig{background:var(--ink);color:var(--sand);padding:10px 16px;border-radius:999px;text-decoration:none;font-weight:800;font-size:14px}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px;align-items:center;padding:20px 0 40px}
+.hero h1{font-size:clamp(46px,7vw,84px);color:#fff;text-shadow:4px 4px 0 var(--ink)}
+.hero p{font-size:18px;font-weight:700;max-width:34em;color:#fff;text-shadow:1px 1px 0 rgba(0,0,0,.4)}
+.ship svg{width:100%;height:auto;display:block}
+.bob{animation:bob 4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-8px) rotate(-1.5deg)}}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.ship{order:-1;max-width:420px}}
+.stats{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+.stat{background:var(--sand);color:var(--ink);border:3px solid var(--ink);border-radius:12px;padding:8px 16px;box-shadow:4px 4px 0 var(--ink)}
+.stat b{font-family:Bangers,Impact,sans-serif;font-size:32px;font-weight:400;display:block;line-height:1}
+.stat span{font-size:13px;font-weight:800}
+</style>
+<header class="top">
+ <div class="wrap">
+  <nav class="nav">
+   <a class="brand" href="#">train.ashu ⚓ Slide Log</a>
+   <a class="ig" href="https://www.instagram.com/train.ashu/" target="_blank" rel="noopener">Follow the voyage on Instagram</a>
+  </nav>
+  <div class="hero">
+   <div>
+    <h1>Every slide from my ML voyage. Free to take.</h1>
+    <p>The visual notes I make while sailing through CampusX's 100 Days of ML (with Krish Naik as backup crew). Search a topic, open the deck, download it, go study.</p>
+    <div class="stats">
+     <div class="stat"><b id="sDecks">–</b><span>decks on board</span></div>
+     <div class="stat"><b id="sDay">–</b><span>days at sea</span></div>
+     <div class="stat"><b>0</b><span>days skipped (goal)</span></div>
+    </div>
+   </div>
+   <div class="ship">
+    <svg viewBox="0 0 400 300" role="img" aria-label="A pirate ship with a red sail sailing at sunset">
+     <circle cx="300" cy="150" r="70" fill="#ffd36b" opacity=".9"/>
+     <g class="bob">
+      <path d="M70 200 L330 200 L300 250 L100 250 Z" fill="#7a4a24" stroke="#2a1d10" stroke-width="5"/>
+      <path d="M90 214h220" stroke="#2a1d10" stroke-width="3"/>
+      <rect x="196" y="60" width="8" height="142" fill="#2a1d10"/>
+      <path d="M120 78 Q200 62 280 78 L270 176 Q200 162 130 176 Z" fill="#f4e4bf" stroke="#2a1d10" stroke-width="5"/>
+      <rect x="168" y="100" width="64" height="44" rx="5" fill="#e2342c" stroke="#2a1d10" stroke-width="4"/>
+      <path d="M180 132l12-14 10 9 16-18" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M204 60 L250 46 L204 34 Z" fill="#e2342c" stroke="#2a1d10" stroke-width="3"/>
+     </g>
+     <path d="M0 250 Q25 238 50 250 T100 250 T150 250 T200 250 T250 250 T300 250 T350 250 T400 250 V300 H0Z" fill="#0d4a68"/>
+     <path d="M0 268 Q30 258 60 268 T120 268 T180 268 T240 268 T300 268 T360 268 T420 268" fill="none" stroke="#e9f6fb" stroke-width="3" opacity=".6"/>
+    </svg>
+   </div>
+  </div>
+ </div>
+</header>
+
+<style>
+.finder{background:var(--sea);padding:24px 0;position:sticky;top:0;z-index:5;border-bottom:4px solid var(--ink)}
+.sbox{display:flex;gap:10px}
+.sbox input{flex:1;font-size:18px;padding:14px 18px;border:3px solid var(--ink);border-radius:12px;background:var(--sand);color:var(--ink);box-shadow:4px 4px 0 var(--ink)}
+.sbox input::placeholder{color:#7b6542}
+.chips{display:flex;gap:8px;margin-top:14px;overflow-x:auto;padding-bottom:4px}
+.chip{flex:none;min-height:44px;padding:8px 16px;border-radius:999px;border:3px solid var(--ink);background:var(--deep);color:var(--foam);font-weight:800;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--gold);color:var(--ink)}
+@media(max-width:900px){.finder{position:static}}
+</style>
+<section class="finder" aria-label="Search decks">
+ <div class="wrap">
+  <div class="sbox">
+   <input id="q" type="search" placeholder="Search a topic… e.g. gradient descent, PCA, SVM" aria-label="Search topics" autocomplete="off">
+  </div>
+  <div class="chips" id="arcs" role="group" aria-label="Filter by arc"></div>
+ </div>
+</section>
+
+<style>
+.list{padding:36px 0 56px}
+.count{font-weight:800;margin:0 0 18px;color:#bfe3f2}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:22px}
+.card{background:var(--paper);color:var(--ink);border:4px solid var(--ink);border-radius:6px;padding:16px;display:flex;flex-direction:column;gap:10px;box-shadow:6px 6px 0 rgba(0,0,0,.45);position:relative;transition:transform .15s}
+.card:hover{transform:translateY(-4px) rotate(-.5deg)}
+.card .w{font-family:Bangers,Impact,sans-serif;font-size:34px;text-align:center;border-bottom:3px double var(--ink);line-height:1}
+.card h3{font-size:26px;color:var(--ink);text-align:center;min-height:2.1em;display:flex;align-items:center;justify-content:center}
+.card .arc{text-align:center;font-weight:800;font-size:13px;background:var(--ink);color:var(--paper);border-radius:4px;padding:3px 8px;align-self:center}
+.tags{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}
+.tags span{font-size:13px;border:2px solid var(--ink);border-radius:999px;padding:1px 9px}
+.bounty{display:flex;justify-content:space-between;border-top:3px double var(--ink);padding-top:8px;font-weight:800;font-size:14px}
+.bounty b{font-family:Bangers,Impact,sans-serif;font-weight:400;font-size:22px;color:var(--red)}
+.acts{display:flex;gap:8px;flex-wrap:wrap}
+.btn{flex:1;min-height:44px;display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:8px 12px;border:3px solid var(--ink);border-radius:10px;font-weight:800;text-decoration:none;cursor:pointer;background:var(--red);color:#fff}
+.btn.alt{background:var(--sand);color:var(--ink)}
+.new{position:absolute;top:-12px;right:-10px;background:var(--gold);border:3px solid var(--ink);border-radius:999px;font-family:Bangers,Impact,sans-serif;font-size:18px;padding:2px 10px;transform:rotate(8deg)}
+.empty{background:var(--sand);color:var(--ink);border:4px dashed var(--ink);border-radius:12px;padding:28px;text-align:center;font-weight:700}
+.empty h3{font-size:30px;margin-bottom:6px}
+.how{margin-top:28px;color:#bfe3f2;font-size:15px}
+.imp{font-size:12px;font-weight:800;border-radius:999px;padding:2px 9px;border:2px solid var(--ink)}
+.imp.must{background:var(--red);color:#fff}.imp.good{background:#bfe3f2;color:var(--ink)}
+.meta{display:flex;justify-content:center;gap:6px;flex-wrap:wrap}
+.kind{font-size:12px;font-weight:800;border:2px dashed var(--ink);border-radius:999px;padding:2px 9px}
+.card.deep{background:#ffe9a8;box-shadow:6px 6px 0 var(--red)}
+.legend{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:0 0 18px;font-size:14px;color:#bfe3f2}
+</style>
+<main class="list wrap" id="decks">
+ <p class="count" id="count">Loading the treasure…</p>
+ <p class="legend"><span class="imp must">Must know</span> core idea, don't skip · <span class="imp good">Good to know</span> useful extra · <span class="kind" style="color:#bfe3f2;border-color:#bfe3f2">Deep dive</span> full animated lesson</p>
+ <div class="grid" id="grid"></div>
+ <p class="how">Deep dives open right here with animations (use ← → keys or swipe). Hit "PDF" to keep a copy for revision. Quick recaps are my older short decks.</p>
+</main>
+
+
+<style>
+.code{background:var(--red);color:#fff;border-top:4px solid var(--ink);padding:40px 0}
+.code h2{font-size:clamp(34px,5vw,52px);text-shadow:3px 3px 0 var(--ink)}
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:18px}
+.rules div{background:rgba(0,0,0,.18);border:3px solid var(--ink);border-radius:12px;padding:14px 16px;font-weight:700}
+.rules b{font-family:Bangers,Impact,sans-serif;font-weight:400;font-size:26px;display:block;color:var(--gold)}
+footer{background:var(--ink);color:var(--sand);padding:22px 0;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+</style>
+<section class="code">
+ <div class="wrap">
+  <h2>The crew's code: no talent montage, just showing up.</h2>
+  <div class="rules">
+   <div><b>Sail daily</b>One lecture is better than zero. Zero days sink ships.</div>
+   <div><b>Learn in public</b>Every deck here is proof of a day I didn't skip.</div>
+   <div><b>Finish the voyage</b>Motivation fades. Discipline gets you to the next island.</div>
+  </div>
+ </div>
+</section>
+<footer>
+ <div class="wrap">
+  <span>Made by Ashutosh · train.ashu · free for everyone learning</span>
+  <span>Course credit: CampusX "100 Days of ML" · Krish Naik</span>
+ </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
