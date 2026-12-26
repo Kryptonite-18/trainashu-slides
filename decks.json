@@ -46,5 +46,30 @@
   ],
   "url": "decks/svm-kernels/",
   "pdf": "decks/svm-kernels/SVM-Kernels-train.ashu.pdf"
+ },
+ {
+  "id": "random-forest",
+  "date": "2026-12-26",
+  "title": "Random Forest: Many Trees, One Wise Answer",
+  "arc": "Trees & Ensembles arc",
+  "importance": "must",
+  "kind": "Deep dive",
+  "tags": [
+   "random forest",
+   "ensemble",
+   "bagging",
+   "bootstrap",
+   "decision trees",
+   "row sampling",
+   "column sampling",
+   "with replacement",
+   "without replacement",
+   "pasting",
+   "majority vote",
+   "classification",
+   "regression"
+  ],
+  "url": "decks/random-forest/",
+  "pdf": "decks/random-forest/Random-Forest-train.ashu.pdf"
  }
 ]
