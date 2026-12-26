@@ -34,6 +34,8 @@ button,input,select{font:inherit}
 @keyframes bob{50%{transform:translateY(-8px) rotate(-1.5deg)}}
 @media(max-width:760px){.hero{grid-template-columns:1fr}.ship{order:-1;max-width:420px}}
 .stats{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+.hero .mission{margin:14px 0 0;max-width:34em;background:var(--sand);color:var(--ink);text-shadow:none;font-size:18px;font-weight:700;border:3px solid var(--ink);border-left:10px solid var(--red);border-radius:12px;padding:12px 16px;box-shadow:4px 4px 0 var(--ink)}
+.hero .mission b{color:#b0322a}
 .stat{background:var(--sand);color:var(--ink);border:3px solid var(--ink);border-radius:12px;padding:8px 16px;box-shadow:4px 4px 0 var(--ink)}
 .stat b{font-family:Bangers,Impact,sans-serif;font-size:32px;font-weight:400;display:block;line-height:1}
 .stat span{font-size:13px;font-weight:800}
@@ -48,6 +50,7 @@ button,input,select{font:inherit}
    <div>
     <h1>Machine learning, explained in moving pictures.</h1>
     <p>Animated visual notes I make while learning machine learning from Nitish Singh's 100 Days of Machine Learning (CampusX). Free for everyone: open a deck in your browser or download the PDF.</p>
+    <p class="mission"><b>The goal:</b> take exactly what each lecture teaches and explain it the intuitive way, with pictures and animations you can actually watch working.</p>
     <div class="stats">
      <div class="stat"><b id="sDecks">–</b><span>decks so far</span></div>
      <div class="stat"><b id="sDay">–</b><span>days of learning</span></div>
