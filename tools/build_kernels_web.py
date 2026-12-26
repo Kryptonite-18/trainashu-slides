@@ -115,7 +115,7 @@ for i, (lab, n, txt) in enumerate(bars):
 S(head('The catch: the new space gets HUGE', 'must') + f'<div class="bars">{bh}</div>' + bullets(["Count of new features if you build every polynomial term by hand.", "Computing and storing all of them = slow and memory-hungry.", "So how does SVM afford <b>infinite</b> dimensions? Next slide."], 2.6, .5) + '<p class="note a" style="--d:4s">Counts = number of polynomial terms up to that degree, including the constant.</p>')
 
 # 8 dot products
-S(head('The secret: SVM only needs dot products', 'must') + '''
+S(head('SVM only needs dot products', 'must') + '''
 <div class="eqs">
  <div class="dstep a" style="--d:.3s"><span>Training (the dual form) only uses pairs of points as</span><div class="eq sm">xᵢ · xⱼ</div></div>
  <div class="dstep a" style="--d:.9s"><span>Prediction for a new point x</span><div class="eq sm">f(x) = Σ αᵢ yᵢ (xᵢ · x) + b</div></div>
@@ -141,7 +141,7 @@ S(head('The kernel trick, with real numbers', 'must') + '''
 <p class="note a" style="--d:2.6s">Same answer, without ever building φ. Swap every xᵢ · xⱼ in SVM for K(xᵢ, xⱼ): that swap is the <b>kernel trick</b>.</p>''')
 
 # 10 similarity
-S(head('Think of a kernel as a similarity score', 'must') + '''
+S(head('A kernel = a similarity score', 'must') + '''
 <div class="two">
  <div class="card a" style="--d:.3s"><b class="small-b">Close points</b><p class="mono">distance = 0.5</p><p class="mono">K = e^(−0.5²) = <b>0.78</b></p><span>very similar</span></div>
  <div class="card a" style="--d:.8s"><b class="small-b">Far points</b><p class="mono">distance = 2</p><p class="mono">K = e^(−2²) = <b>0.02</b></p><span>basically strangers</span></div>
@@ -158,7 +158,7 @@ S(head('The four kernels you will meet', 'must') + '''
 
 # 12 same data three kernels
 c1, c2, c3 = D['circ_linear'], D['circ_poly'], D['circ_rbf']
-S(head('Same data, three kernels (real results)', 'must') + f'''
+S(head('Three kernels, same data', 'must') + f'''
 <div class="three">
 {panel_svg(c1, 'Linear', f'{c1["train"]}% accuracy', .2)}
 {panel_svg(c2, 'Polynomial, d = 2', f'{c2["train"]}% accuracy', .7)}
