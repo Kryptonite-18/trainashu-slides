@@ -28,7 +28,7 @@ function render() {
       <div class="bounty"><span>Bounty</span><b>Day ${dayNo(i.date)} of the grind</b></div>
       <div class="acts">${u ? `<a class="btn" href="${esc(u)}"${u.startsWith('https') ? ' target="_blank" rel="noopener"' : ''}>Open deck</a>` : ''}${p ? `<a class="btn alt" href="${esc(p)}" download>PDF ⬇</a>` : ''}${safeUrl(i.alt) ? `<a class="btn alt" href="${esc(safeUrl(i.alt))}" target="_blank" rel="noopener">Slides ▶</a>` : ''}</div>
     </article>`;
-  }).join('') : `<div class="empty"><h3>No treasure on that island yet</h3>Nothing matches "${esc(q)}". Try another word, or check back: new decks drop as the voyage goes on.</div>`;
+  }).join('') : `<div class="empty"><h3>Nothing here yet</h3>Nothing matches "${esc(q)}". Try another word, or check back: new decks are added as I learn.</div>`;
 }
 
 $('q').addEventListener('input', e => { q = e.target.value.trim(); render(); });

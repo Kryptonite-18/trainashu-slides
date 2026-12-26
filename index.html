@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>train.ashu Slide Log</title>
-<meta name="description" content="Free animated machine learning slide decks from the train.ashu learn-in-public voyage: search a topic, open the deck, download the PDF.">
-<meta name="claude:search" content="A pirate-adventure themed library of machine learning lecture slide decks from a learn-in-public challenge. Visitors search topics like regression, PCA or SVM, filter by arc, and open or download each deck from wanted-poster style cards. Looks like a sunset ocean with a sailing ship and parchment bounty posters.">
+<meta name="description" content="Free animated machine learning slide decks by train.ashu: watch the lecture, then use the slides to see how each model actually works. Open in any browser or download the PDF.">
+<meta name="claude:search" content="A library of animated machine learning slide decks from a learn-in-public challenge, with a sunset-sea illustration. Visitors search topics like regression, PCA or SVM, filter by arc, and open or download each deck from wanted-poster style cards. Looks like a sunset ocean with a sailing ship and parchment bounty posters.">
 <link href="fonts/fonts.css" rel="stylesheet">
 <style>
 :root{color-scheme:dark;--sea:#0d4a68;--deep:#072a3d;--sand:#f4e4bf;--paper:#efd9a7;--ink:#2a1d10;--red:#e2342c;--gold:#ffc83d;--foam:#e9f6fb}
@@ -41,16 +41,16 @@ button,input,select{font:inherit}
 <header class="top">
  <div class="wrap">
   <nav class="nav">
-   <a class="brand" href="#">train.ashu ⚓ Slide Log</a>
-   <a class="ig" href="https://www.instagram.com/train.ashu/" target="_blank" rel="noopener">Follow the voyage on Instagram</a>
+   <a class="brand" href="#">train.ashu · Slide Log</a>
+   <a class="ig" href="https://www.instagram.com/train.ashu/" target="_blank" rel="noopener">Follow on Instagram</a>
   </nav>
   <div class="hero">
    <div>
-    <h1>Every slide from my ML voyage. Free to take.</h1>
-    <p>The visual notes I make while sailing through CampusX's 100 Days of ML (with Krish Naik as backup crew). Search a topic, open the deck, download it, go study.</p>
+    <h1>Machine learning, explained in moving pictures.</h1>
+    <p>Animated visual notes I make while learning machine learning from Nitish Singh's 100 Days of Machine Learning (CampusX). Free for everyone: open a deck in your browser or download the PDF.</p>
     <div class="stats">
-     <div class="stat"><b id="sDecks">–</b><span>decks on board</span></div>
-     <div class="stat"><b id="sDay">–</b><span>days at sea</span></div>
+     <div class="stat"><b id="sDecks">–</b><span>decks so far</span></div>
+     <div class="stat"><b id="sDay">–</b><span>days of learning</span></div>
      <div class="stat"><b>0</b><span>days skipped (goal)</span></div>
     </div>
    </div>
@@ -73,6 +73,26 @@ button,input,select{font:inherit}
   </div>
  </div>
 </header>
+
+<style>
+.guide{background:var(--sand);color:var(--ink);border-bottom:4px solid var(--ink);padding:40px 0}
+.guide h2{font-size:clamp(32px,4.5vw,46px)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:18px}
+.steps div{background:#fff8e6;border:3px solid var(--ink);border-radius:14px;padding:16px 18px;box-shadow:5px 5px 0 var(--ink);font-weight:700}
+.steps b{font-family:Bangers,Impact,sans-serif;font-weight:400;font-size:28px;display:block;color:var(--red);line-height:1.1;margin-bottom:6px}
+.honest{margin:22px 0 0;max-width:62em;font-size:17px;border-left:6px solid var(--red);padding-left:14px}
+</style>
+<section class="guide" aria-labelledby="howto">
+ <div class="wrap">
+  <h2 id="howto">How to get the most out of these slides</h2>
+  <div class="steps">
+   <div><b>1. Watch the lecture first</b>Pick any playlist you like and watch the lecture on that topic. The slides click much better once you've heard it explained.</div>
+   <div><b>2. Then open the deck</b>Use it to see how the model actually works: points moving, lines shifting, margins growing. That's why there's so much animation.</div>
+   <div><b>3. Keep the PDF for revision</b>Download it and flip through before exams or interviews.</div>
+  </div>
+  <p class="honest">An honest note: these slides follow how I understood each lecture, my own order and intuition. I've tried my best to fit in everything important, but my main goal was to help myself and you <em>see</em> how each technique works step by step. Think of them as a companion to the lecture, not a replacement.</p>
+ </div>
+</section>
 
 <style>
 .finder{background:var(--sea);padding:24px 0;position:sticky;top:0;z-index:5;border-bottom:4px solid var(--ink)}
@@ -121,10 +141,10 @@ button,input,select{font:inherit}
 .legend{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:0 0 18px;font-size:14px;color:#bfe3f2}
 </style>
 <main class="list wrap" id="decks">
- <p class="count" id="count">Loading the treasure…</p>
+ <p class="count" id="count">Loading decks…</p>
  <p class="legend"><span class="imp must">Must know</span> core idea, don't skip · <span class="imp good">Good to know</span> useful extra · <span class="kind" style="color:#bfe3f2;border-color:#bfe3f2">Deep dive</span> full animated lesson</p>
  <div class="grid" id="grid"></div>
- <p class="how">Deep dives open right here with animations (use ← → keys or swipe). Hit "PDF" to keep a copy for revision. Quick recaps are my older short decks.</p>
+ <p class="how">Deep dives open right here with animations (use ← → keys or swipe). Hit "PDF" to keep a copy for revision.</p>
 </main>
 
 
@@ -139,18 +159,18 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 </style>
 <section class="code">
  <div class="wrap">
-  <h2>The crew's code: no talent montage, just showing up.</h2>
+  <h2>No talent montage. Just showing up.</h2>
   <div class="rules">
-   <div><b>Sail daily</b>One lecture is better than zero. Zero days sink ships.</div>
+   <div><b>Show up daily</b>One lecture beats zero lectures. Zero days are the real enemy.</div>
    <div><b>Learn in public</b>Every deck here is proof of a day I didn't skip.</div>
-   <div><b>Finish the voyage</b>Motivation fades. Discipline gets you to the next island.</div>
+   <div><b>Finish what you start</b>Motivation fades. Discipline carries you to the end.</div>
   </div>
  </div>
 </section>
 <footer>
  <div class="wrap">
   <span>Made by Ashutosh · train.ashu · free for everyone learning</span>
-  <span>Course credit: Nitish Singh · CampusX "100 Days of ML"</span>
+  <span>Course credit: Nitish Singh · CampusX "100 Days of Machine Learning"</span>
  </div>
 </footer>
 

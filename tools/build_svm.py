@@ -86,7 +86,7 @@ def bullets(items, d0=0.4, step=0.35):
 # 1 cover
 S(f'''<div class="cover">
  <div class="ctext">
-  <span class="kick a">train.ashu · 100 Days of ML · Deep dive</span>
+  <span class="kick a">train.ashu · 100 Days of Machine Learning · Deep dive</span>
   <h1 class="a" style="--d:.2s">Support Vector Machines</h1>
   <p class="sub a" style="--d:.5s">The widest road wins.</p>
   <span class="imp must a" style="--d:.8s">Must know</span>
@@ -370,7 +370,7 @@ S('''<div class="end">
  <h1 class="a">One more topic down.</h1>
  <p class="sub a" style="--d:.4s">No talent montage. Just showing up daily.</p>
  <p class="a" style="--d:.8s">More decks → <b>train.ashu</b> on Instagram</p>
- <a class="btn a" style="--d:1.1s" href="../../">⚓ Back to the Slide Log</a>
+ <a class="btn a" style="--d:1.1s" href="../../">← Back to the Slide Log</a>
 </div>''', 'c-end')
 
 tpl = open('/home/claude/svm_template.html').read()
