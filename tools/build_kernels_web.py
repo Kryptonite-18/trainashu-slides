@@ -235,6 +235,7 @@ S('''<div class="end">
  <p class="sub a" style="--d:.4s">No talent montage. Just showing up daily.</p>
  <p class="a" style="--d:.8s">More decks → <b>train.ashu</b> on Instagram</p>
  <a class="btn a" style="--d:1.1s" href="../../">← Back to the Slide Log</a>
+ <a class="btn a" style="--d:1.3s;background:#ffc83d;color:#2a1d10" href="https://buymeacoffee.com/ashu18" target="_blank" rel="noopener">☕ Buy me a coffee</a>
 </div>''', 'c-end')
 
 extra_css = '''

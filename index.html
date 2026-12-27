@@ -29,6 +29,8 @@ button,input,select{font:inherit}
 .top{background:linear-gradient(#ff9a3c 0%,#ff6b4a 30%,#c2416b 55%,var(--sea) 56%,var(--deep) 100%);position:relative;overflow:hidden}
 .nav{display:flex;justify-content:space-between;align-items:center;padding:16px 0;gap:12px;flex-wrap:wrap}
 .brand{font-family:Bangers,Impact,sans-serif;font-size:28px;color:#fff;text-decoration:none;text-shadow:2px 2px 0 var(--ink)}
+.navr{display:flex;gap:10px;flex-wrap:wrap}
+.coffee{background:var(--gold);color:var(--ink);padding:10px 16px;border-radius:999px;text-decoration:none;font-weight:800;font-size:14px;border:2px solid var(--ink)}
 .ig{background:var(--ink);color:var(--sand);padding:10px 16px;border-radius:999px;text-decoration:none;font-weight:800;font-size:14px}
 .hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px;align-items:center;padding:20px 0 40px}
 .hero h1{font-size:clamp(46px,7vw,84px);color:#fff;text-shadow:4px 4px 0 var(--ink)}
@@ -48,7 +50,7 @@ button,input,select{font:inherit}
  <div class="wrap">
   <nav class="nav">
    <a class="brand" href="#">train.ashu · Slide Log</a>
-   <a class="ig" href="https://www.instagram.com/train.ashu/" target="_blank" rel="noopener">Follow on Instagram</a>
+   <span class="navr"><a class="coffee" href="https://buymeacoffee.com/ashu18" target="_blank" rel="noopener">☕ Buy me a coffee</a><a class="ig" href="https://www.instagram.com/train.ashu/" target="_blank" rel="noopener">Follow on Instagram</a></span>
   </nav>
   <div class="hero">
    <div>
@@ -176,7 +178,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 </section>
 <footer>
  <div class="wrap">
-  <span>Made by Ashutosh · train.ashu · free for everyone learning</span>
+  <span>Made by Ashutosh · train.ashu · free for everyone learning · if it helped, <a href="https://buymeacoffee.com/ashu18" target="_blank" rel="noopener" style="color:var(--gold)">buy me a coffee ☕</a></span>
   <span>Course credit: Nitish Singh · CampusX "100 Days of Machine Learning"</span>
  </div>
 </footer>
